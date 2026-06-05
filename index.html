@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Tutor Wallah | Premium Home Tuition Consultancy Kanpur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      /* Light Olive Green Background */
+      background: #EFF5E8;
+      color: #2C3E2B;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* ========== HEADER / NAVIGATION - ENLARGED LOGO (1.5x) ========== */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 1.2rem 0;
+      gap: 1.8rem;
+      border-bottom: 1px solid #DCE6D2;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    /* Logo size increased by 1.5x: was 115px, now 172px */
+    .logo img {
+      max-height: 172px;
+      width: auto;
+      object-fit: contain;
+      border-radius: 16px;
+      transition: transform 0.2s;
+    }
+    .logo img:hover {
+      transform: scale(1.02);
+    }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .logo-name {
+      font-size: 3.1rem;
+      font-weight: 800;
+      color: #4A6741;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+    .logo-tag {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #6E8F5A;
+      background: #F4F8EF;
+      padding: 0.3rem 1.1rem;
+      border-radius: 40px;
+      display: inline-block;
+      width: fit-content;
+      margin-top: 10px;
+      border: 1px solid #E0EAD6;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #5A6E52;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    .nav-links a:hover {
+      color: #4A6741;
+    }
+
+    /* ========== BUTTONS ========== */
+    .btn-primary {
+      background: #4A6741;
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-primary:hover {
+      background: #3A5532;
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #4A6741;
+      color: #4A6741;
+      padding: 0.75rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-outline:hover {
+      background: #4A6741;
+      color: white;
+    }
+
+    /* ========== HERO SECTION ========== */
+    .hero {
+      padding: 4rem 0 4rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .hero-content {
+      flex: 1.2;
+    }
+    .hero-content h1 {
+      font-size: 2.9rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 1.2rem;
+      color: #2C3E2B;
+    }
+    .highlight {
+      color: #4A6741;
+    }
+    .hero-badge {
+      background: #F4F8EF;
+      display: inline-block;
+      padding: 0.3rem 1.2rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+      color: #4A6741;
+      border: 1px solid #E0EAD6;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      margin-top: 1.8rem;
+      flex-wrap: wrap;
+    }
+    .stat-item {
+      text-align: left;
+    }
+    .stat-number {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: #4A6741;
+    }
+    .hero-image {
+      flex: 0.9;
+      background: #F4F8EF;
+      padding: 2rem;
+      border-radius: 28px;
+      text-align: center;
+      border: 1px solid #E0EAD6;
+    }
+    .hero-image i {
+      font-size: 5rem;
+      color: #4A6741;
+    }
+
+    /* ========== SECTIONS ========== */
+    section {
+      padding: 4rem 0;
+      border-bottom: 1px solid #DCE6D2;
+    }
+    .section-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: #2C3E2B;
+    }
+    .section-sub {
+      color: #6A7E5E;
+      margin-bottom: 2rem;
+      font-size: 0.98rem;
+    }
+
+    /* ========== REGISTRATION CARDS ========== */
+    .reg-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      margin-top: 0.5rem;
+    }
+    .reg-card {
+      background: white;
+      border-radius: 28px;
+      padding: 2rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+      border: 1px solid #DCE6D2;
+      transition: all 0.25s;
+      text-align: left;
+    }
+    .reg-card:hover {
+      border-color: #B8CEA8;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.06);
+    }
+    .card-icon {
+      font-size: 2.2rem;
+      background: #F4F8EF;
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 18px;
+      margin-bottom: 1.2rem;
+      color: #4A6741;
+    }
+    .reg-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.5rem;
+      color: #2C3E2B;
+    }
+    .reg-card p {
+      color: #6A7E5E;
+      margin-bottom: 1.5rem;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+    .form-btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* ========== FEATURES GRID ========== */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.8rem;
+      margin-top: 1rem;
+    }
+    .feature-item {
+      text-align: center;
+      padding: 1.2rem;
+      background: white;
+      border-radius: 24px;
+      border: 1px solid #DCE6D2;
+      transition: all 0.2s;
+    }
+    .feature-item:hover {
+      transform: translateY(-2px);
+      border-color: #B8CEA8;
+    }
+    .feature-item i {
+      font-size: 2rem;
+      color: #4A6741;
+      margin-bottom: 0.8rem;
+    }
+    .feature-item h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+      color: #2C3E2B;
+    }
+    .feature-item p {
+      font-size: 0.86rem;
+      color: #6A7E5E;
+    }
+
+    /* ========== CONTACT SECTION ========== */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: space-between;
+    }
+    .contact-card {
+      flex: 1;
+      background: white;
+      padding: 1.4rem;
+      border-radius: 24px;
+      border: 1px solid #DCE6D2;
+      text-align: center;
+      min-width: 180px;
+      transition: all 0.2s;
+    }
+    .contact-card:hover {
+      transform: translateY(-2px);
+      border-color: #B8CEA8;
+    }
+    .contact-card i {
+      font-size: 1.7rem;
+      color: #4A6741;
+    }
+    .contact-card h3 {
+      margin: 0.6rem 0 0.3rem;
+      font-size: 1.15rem;
+      color: #2C3E2B;
+    }
+    .address-card {
+      background: #F4F8EF;
+      padding: 1.3rem;
+      border-radius: 24px;
+      margin-top: 1.8rem;
+      font-size: 0.92rem;
+      color: #2C3E2B;
+      text-align: center;
+      border: 1px solid #E0EAD6;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      background: #2C3E2B;
+      color: #C8DEC0;
+      padding: 2rem 0;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+
+    /* ========== WHATSAPP FLOATING BUTTON ========== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25D366;
+      color: white;
+      border-radius: 50px;
+      padding: 11px 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      z-index: 1000;
+      font-size: 0.9rem;
+    }
+    .whatsapp-float:hover {
+      background: #128C7E;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 780px) {
+      .hero-content h1 { font-size: 2.1rem; }
+      .navbar { flex-direction: column; text-align: center; }
+      .logo { justify-content: center; }
+      .logo-name { font-size: 2.2rem; }
+      .logo img { max-height: 120px; }
+      .section-title { font-size: 1.6rem; }
+      .hero-stats { justify-content: center; text-align: center; }
+      .stat-item { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/916391690175?text=Hello%20Tutor%20Wallah%2C%20I%20need%20home%20tuition%20in%20Kanpur" class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <!-- Logo with correct uppercase extension -->
+        <img src="1000274812.PNG" alt="Tutor Wallah Logo" onerror="this.style.display='none'">
+        <div class="logo-text">
+          <span class="logo-name">TUTOR WALLAH</span>
+          <span class="logo-tag"><i class="fas fa-chalkboard-user"></i> Premium Home Tuition Consultancy • Est. 2020</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#register">Register</a>
+        <a href="#features">Why Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section id="home">
+    <div class="container hero">
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fas fa-map-marker-alt"></i> Kanpur Nagar • CBSE • ICSE • UP Board</div>
+        <h1>Find the Perfect <span class="highlight">Home Tutor</span> or Become One</h1>
+        <p>Managed by <strong>Vikas Shukla</strong> (Founder) — Tutor Wallah is Kanpur's most trusted home tuition consultancy since 2020. 200+ verified tutors, 500+ happy families across all zones.</p>
+        <div class="hero-stats">
+          <div class="stat-item"><span class="stat-number">200+</span><br>Qualified Tutors</div>
+          <div class="stat-item"><span class="stat-number">500+</span><br>Students Placed</div>
+          <div class="stat-item"><span class="stat-number">100%</span><br>Verified & Trusted</div>
+        </div>
+        <div style="margin-top: 2rem; display: flex; gap: 1.2rem; flex-wrap: wrap;">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScWS9a5vv-lI6xh6Yh5RPeEhRfLYiDeR-BL96GebE6pOBitcg/viewform?usp=pp" target="_blank" class="btn-primary"><i class="fas fa-user-graduate"></i> Become a Tutor</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScJ4vNBPRJvBDhpfy84tDYaHhvlEubcEoEaTj7LQI4vzpdSDw/viewform?usp=pp" target="_blank" class="btn-outline"><i class="fas fa-users"></i> Find a Tutor</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <i class="fas fa-chalkboard-user"></i>
+        <p style="margin-top: 1rem; font-weight: 500;">"Quality education at your doorstep"</p>
+        <p style="font-size: 0.85rem;">— Vikas Shukla, Founder</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Portal -->
+  <section id="register">
+    <div class="container">
+      <h2 class="section-title">📋 Registration Portal</h2>
+      <p class="section-sub">Join our network of experienced educators or request a qualified home tutor — all registrations go directly to our secure database.</p>
+      <div class="reg-grid">
+        <div class="reg-card">
+          <div class="card-icon"><i class="fas fa-chalkboard-user"></i></div>
+          <h3>📚 Become a Tutor</h3>
+          <p>Experienced tutors looking for home tuition assignments in Kanpur. Join 200+ trusted educators and grow your teaching career.</p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScWS9a5vv-lI6xh6Yh5RPeEhRfLYiDeR-BL96GebE6pOBitcg/viewform?usp=pp" target="_blank" class="btn-primary form-btn">Register as Tutor →</a>
+        </div>
+        <div class="reg-card">
+          <div class="card-icon"><i class="fas fa-hand-holding-heart"></i></div>
+          <h3>👪 Find a Home Tutor</h3>
+          <p>Guardians looking for qualified home tutors for their children. Tell us your requirements and we'll find the perfect match within 24 hours.</p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScJ4vNBPRJvBDhpfy84tDYaHhvlEubcEoEaTj7LQI4vzpdSDw/viewform?usp=pp" target="_blank" class="btn-primary form-btn" style="background:#5A7A4E;">Request a Tutor →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="features">
+    <div class="container">
+      <h2 class="section-title">✨ Why Tutor Wallah?</h2>
+      <p class="section-sub">What makes us Kanpur's most reliable home tuition consultancy since 2020.</p>
+      <div class="features-grid">
+        <div class="feature-item"><i class="fas fa-user-check"></i><h4>Verified Tutors</h4><p>Background, qualification & experience verified</p></div>
+        <div class="feature-item"><i class="fas fa-map-marked-alt"></i><h4>Pan Kanpur Coverage</h4><p>All areas: Barra, Kalyanpur, Kakadeo, Govind Nagar, Kidwai Nagar & more</p></div>
+        <div class="feature-item"><i class="fas fa-school"></i><h4>All Boards</h4><p>CBSE, ICSE, UP Board, ISC, Cambridge — complete support</p></div>
+        <div class="feature-item"><i class="fas fa-clock"></i><h4>24-Hour Matching</h4><p>Quick connect with the right tutor for your child</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">📞 Get in Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-card"><i class="fas fa-phone-alt"></i><h3>Call Us</h3><p style="font-weight: 700; font-size: 1.2rem;">+91 6391690175</p><p style="font-size:0.8rem;">Mon-Sat, 10 AM - 7 PM</p></div>
+        <div class="contact-card"><i class="fab fa-whatsapp"></i><h3>WhatsApp</h3><p style="font-weight: 700; font-size: 1.2rem;">+91 6391690175</p><a href="https://wa.me/916391690175" style="color:#4A6741; font-weight:500;">Chat with us →</a></div>
+        <div class="contact-card"><i class="fas fa-map-marker-alt"></i><h3>Office Address</h3><p>E-162, Barra 8, Kanpur<br>Near KDMA International School<br>Pin Code: 208027</p></div>
+      </div>
+      <div class="address-card">
+        <i class="fas fa-school"></i> <strong>Complete Service Area:</strong> Entire Kanpur Nagar including Barra, Kalyanpur, Govind Nagar, Kakadeo, Kidwai Nagar, Panki, Jajmau, Swaroop Nagar, Lajpat Nagar, and all surrounding areas. We cover all major localities in Kanpur.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Tutor Wallah</strong> — Premium Home Tuition Consultancy, Kanpur Nagar | Established 2020</p>
+    <p>© 2026 Tutor Wallah | Managed by Vikas Shukla, Founder</p>
+    <p><i class="fas fa-phone-alt"></i> +91 6391690175 | <i class="fab fa-whatsapp"></i> WhatsApp: +91 6391690175</p>
+    <p><i class="fas fa-map-marker-alt"></i> E-162, Barra 8, Kanpur - 208027 (Near KDMA International School)</p>
+  </div>
+</footer>
+
+</body>
+</html>
